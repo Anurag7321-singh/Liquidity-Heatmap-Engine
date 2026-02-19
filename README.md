@@ -7,7 +7,6 @@ python main.py
 **Anurag Pratap Singh**
 
 ## What is this project about?
-```markdown
 Liquidity Heatmap Engine is a quantitative finance project that simulates and visualizes Level 2 order book dynamics using an animated liquidity heatmap. The system models order book imbalance, volume clustering, and liquidity walls to provide insights into market microstructure behavior.
 
 ## Microstructure Theory
