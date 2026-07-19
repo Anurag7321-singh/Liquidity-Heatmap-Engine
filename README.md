@@ -35,7 +35,7 @@ Market microstructure studies how trades, orders, and prices interact in financi
 - Liquidity clustering detection  
 - Financial data visualization techniques  
 - Simulation of dynamic trading environments
-## 🚀 Future Improvements
+## Future Improvements
 
 - Integrate real-time crypto exchange order book data  
 - Add order flow imbalance indicators  
